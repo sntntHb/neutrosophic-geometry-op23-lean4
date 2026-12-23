@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20223-informational.svg)](https://github.com/Okidoki9903/unsolved-science)
+[![PR #5057](https://img.shields.io/badge/unsolved--science-PR%20%235057-brightgreen.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5057)
 
 Complete, standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, 2,844 lines) formalization resolving **Open Problem 23** from:
 
